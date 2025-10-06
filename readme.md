@@ -119,8 +119,7 @@ We welcome contributions to the TIF project! If you would like to contribute, pl
 4. Submit a pull request to the main repository.
 
 ## Acknowledgement
-Reference: Our research paper **"TIF: Time-series-based Image Fusion Algorithm"** is submitted to the *Remote Sensing of Environmet* for review.
-
+Reference: Song, K., Zhu, Z., Qiu, S., Olofsson, P., Neigh, C. S., Ju, J., & Zhou, Q. (2025). TIF: A time-series-based image fusion algorithm. Remote Sensing of Environment, 331, 115035. DOI: https://doi.org/10.1016/j.rse.2025.115035
 
 If you have any questions, please contact Zhe Zhu (zhe@uconn.edu) and Kexin Song (kexin.song@uconn.edu) at Department of Natural Resources and the Environment, University of Connecticut.
 
